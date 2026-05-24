@@ -1,0 +1,25 @@
+---
+
+### Saran untuk `.gitignore` (Flutter)
+Agar repository tetap bersih dari file-file sampah, pastikan file `.gitignore` Anda mencakup:
+
+```text
+# General
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.metadata
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Firebase/Sensitive
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+.env
+
+# IDE/System
+.vscode/
+.idea/
+.DS_Store
